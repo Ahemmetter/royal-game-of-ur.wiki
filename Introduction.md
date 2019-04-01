@@ -1,5 +1,3 @@
-# Introduction
-
 The Royal Game of Ur is one of the oldest board games known to archaeology. Well-conserved remains of boards, along with a description of the game rules have been found in the 1920s in Mesopotamia. Its history can be traced back up to 5000 years ago, and has been played for a large amount of this time. Variations of this game have been known and played in other ancient civilizations, such as the Egyptians and Romans.
 
 ![Original game board in the British Museum](https://raw.githubusercontent.com/ahemmetter/royal-game-of-ur/master/rgouoriginal.jpg)
